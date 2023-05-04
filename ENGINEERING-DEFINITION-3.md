@@ -17,7 +17,3 @@
 |Score(+) |   | 33 |   | 15 | 30|
 |Score (-) |   | 6 |   | 22 | 14|
 |Total |   | 27 |   | -7 | 16|
-
-<!--EndFragment-->
-</body>
-</html>
