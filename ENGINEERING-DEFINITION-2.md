@@ -12,3 +12,15 @@
 |9 |   | Provide design options for users|
 |10 |   | Proper movement of the ball according to pen|
 |11 |   | Maintain constant contact with the ball|
+## FUNTION TREE
+
+
+
+
+### Morphological Chart
+
+|Ball holder|Sensors|Drawing|Indication|  
+|------------|---------|----------|------| 
+|Hold the ball|It should sense the ball|Pattern drawing(2D Or normal)|Indication after completion|  
+|Firm grip on ball and pen|           |Provide design options for users|   |  
+|Maintain constant contact with the ball|   |Able to make mutiple pattern|   |  
