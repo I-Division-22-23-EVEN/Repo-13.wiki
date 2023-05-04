@@ -18,9 +18,11 @@
 
 
 ### Morphological Chart
-
-|Ball holder|Sensors|Drawing|Indication|  
-|------------|---------|----------|------| 
-|Hold the ball|It should sense the ball|Pattern drawing(2D Or normal)|Indication after completion|  
-|Firm grip on ball and pen|           |Provide design options for users|   |  
-|Maintain constant contact with the ball|   |Able to make mutiple pattern|   |  
+|Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
+|-- | -- | -- | -- | -- | --|
+|1 | Ball Holder | Elastic Holder | Clamp Style ball holders |   |  
+|2 | Sensors | IR Sensor | Electric sensor | Pressure sensor |  
+|3 | Drawing | Markers | Pencils | Sketch pens | Crayons
+|4 | Indication | Vibration | Sound | LED | Audible alarms
+|5 | Pattern | 2D | Normal | 3D |  
+|6 | Pen Holder | Robotic Arm | Adjusting nuts |   |  
