@@ -14,3 +14,5 @@
 | What should be the signal given before and after completion of painting? | It should be able to provide signals before and after complition of painting |   | yes |   |  
 | should the machine designed be portable or not? | it should be portable |   | yes |   |  
 | Which kind of colours can be pained on ball? | Bright or light colours | yes |   |   |  
+
+## PROBLEM DEFINITION
