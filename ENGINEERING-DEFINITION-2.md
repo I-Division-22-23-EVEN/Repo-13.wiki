@@ -26,3 +26,14 @@
 |4 | Indication | Vibration | Sound | LED | Audible alarms
 |5 | Pattern | 2D | Normal | 3D |  
 |6 | Pen Holder | Robotic Arm | Adjusting nuts |   |  
+####
+|Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
+|-- | -- | -- | -- | --|
+|Ball Holder | Robotic arm joint | Elastic Holder | Clamp Style ball holders | Elastic Holder|
+|Sensors | IR Sensors | Electric Sensors | IR Sensors | Pressure Sensor|
+|Drawing | Pencils | Pens | Markers | Crayons|
+|Indication | LED Display | Vibration | Audible alarms | LED|
+|Pattern | Normal | 2D | 3D | Normal|
+|Firm grip on ball | Adjusting Nuts | Rubber gripper | Adjusting Nuts |  
+|Maintain constant support with ball | Springs | hand gripper | steel | |
+|Rotate the ball | Stepper motors | AC Motors | DC Motors |  
