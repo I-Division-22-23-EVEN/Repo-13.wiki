@@ -16,3 +16,4 @@
 | Which kind of colours can be pained on ball? | Bright or light colours | yes |   |   |  
 
 ## PROBLEM DEFINITION
+Design a semi-automated arduino based egg ball painter which is able to print aesthetic designs and can sustain oil,water,acrylic paint.The machine should be able to print design on plastic ball with the help of brush pen or pencil.The machine should print the given pattern over the ball.The preparation of  machine must not exceed the budget of 2500-3000.It should be able to print design on 1 ball at a single time. The minimum time requried to print a design on the ball must not exceed 10-15 mins.The machine should be able to provide signals before and after completion of the painting.The machine should be easily portable and user friendly.
