@@ -1,4 +1,10 @@
-# Subsystem Unit
+# Functional Clustering 
+![WhatsApp Image 2023-05-04 at 20 08 36](https://user-images.githubusercontent.com/130496880/236281981-c54e75db-daf2-4333-bbb2-9d95c56528fc.jpg)
+
+
+
+
+## Subsystem Unit
 |Sl.No|Subsystem|
 |----|----------|
 |1   |Ball Holder Unit|
@@ -7,7 +13,7 @@
 |4   |Drawing Unit|
 
 
-## Interaction Details 
+### Interaction Details 
 |Ball Holder Unit|Sensor Unit|Indication Unit|Drawing Unit|
 |----------------|-----------|----------------|-----------|
 |Spatial|-|-|Yes|
