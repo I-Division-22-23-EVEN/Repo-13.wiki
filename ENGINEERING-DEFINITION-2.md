@@ -13,10 +13,11 @@
 |10 |   | Proper movement of the ball according to pen|
 |11 |   | Maintain constant contact with the ball|
 ## FUNTION TREE
-![Function Tree](C:\Users\hp\Downloads\WhatsApp Image 2023-05-05 at 15.16.10.jpg)
 
 
 
+
+![WhatsApp Image 2023-05-05 at 15 16 11](https://user-images.githubusercontent.com/131159104/236436353-7f1cc371-8740-48f8-9e1b-b00eca066b2b.jpg)
 
 ### Morphological Chart
 |Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
