@@ -2,16 +2,16 @@
 |Objectives | Weights|
 |-- | --|
 |aesthetic designs | 8
-|brush, pen, pencil | 8|
-|plastic ball | 9|
+|Semi-automatic| 8|
+|Compact| 9|
 |Sketches | 7|
 |Cost | 6|
 ## Pugh chart
 |Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4|
 |-- | -- | -- | -- | -- | --|
 |aesthetic designs | 8 | ++ | Datum | + | ++|
-|brush, pen, pencil | 8 | + | Datum | -- | +
-|plastic ball | 9 | + | Datum | 0 | 0
+|Semi-automatic | 8 | + | Datum | -- | +
+|Compact| 9 | + | Datum | 0 | 0
 |Sketches | 7 | 0 | Datum | + | --
 |Cost | 6 | - | Datum | - | +|
 |Score(+) |   | 33 |   | 15 | 30|
