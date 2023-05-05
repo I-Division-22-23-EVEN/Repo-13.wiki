@@ -2,7 +2,7 @@
 |SI NO | Functions from User Perspective | Functions from Designer perspective|
 |-- | -- | --|
 |1 | Indication the start and stop of the machine | Ball holder|
-|2 | User friendly | Pattern drawing (2D Or normal)
+|2 |  | Pattern drawing (2D Or normal)
 |3 |   | Indication after completion|
 |4 |   | Sense the ball|
 |5 |   | Hold the ball|
