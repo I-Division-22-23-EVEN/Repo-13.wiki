@@ -10,7 +10,7 @@
 | What is the time required to paint one ball? | 10-15 min |   |   | yes |  
 | Which type of ball it can paint? | plastic ball | yes |   |   |  
 | Should the ball be painted by brush, pen, roller or pencil? | brush, pen, pencil | yes |   |   |  
-| What should be the quality of machine? | good quality |   |   |   |  
+| What should be the quality of machine? | good quality |   | yes  |   |  
 | What should be the signal given before and after completion of painting? | It should be able to provide signals before and after completion of painting |   | yes |   |  
 | should the machine designed be portable or not? | it should be portable |   | yes |   |  
 | Which kind of colours can be painted on ball? | Bright or light colours | yes |   |   |  
