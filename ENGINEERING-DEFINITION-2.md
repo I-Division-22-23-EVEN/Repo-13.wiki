@@ -30,11 +30,12 @@
 ####
 |Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
 |-- | -- | -- | -- | --|
-|Ball Holder | Robotic arm joint | Elastic Holder | Clamp Style ball holders | Elastic Holder|
-|Sensors | IR Sensors | Electric Sensors | IR Sensors | Pressure Sensor|
-|Drawing | Pencils | Pens | Markers | Crayons|
+|Ball Holder | Robotic arm joint![Robotic arm image](https://www.pantechsolutions.net/wp-content/uploads/2021/09/fpgabasedroboticarmcontrollerusingspartan3astickboard9.jpg)| Elastic Holder![Elastic holder image](https://m.media-amazon.com/images/I/51k28A8IImL._SX679_.jpg) | Clamp Style ball holders![Clamp style ball holder](https://5.imimg.com/data5/FB/YS/MY-52347675/ss-pipe-holder-clamp-500x500.jpeg) | |
+|Sensors | IR Sensors![IR Sensors](https://m.media-amazon.com/images/I/61gbfMxD+rL._SX522_.jpg) | Electric Sensors![Electric Sensors](https://m.media-amazon.com/images/I/81dhaHbW2sL._SX522_.jpg) |  | |
+|Drawing | Pencils![Pencil image](https://5.imimg.com/data5/NC/IK/MY-50490048/colour-pencils-500x500.jpg) | Pens![Pen Image](https://m.media-amazon.com/images/I/310HiBU8TXL._SX522_.jpg) | Markers![Markers image](https://www.penhouse.in/media/catalog/product/1/9/19212_artline_1.jpg?width=870&height=1110&store=default&image-type=image) | Crayons![Crayons Image](https://stylehub.shoppersstop.com/wp-content/uploads/2017/10/cryons.jpg)|
 |Indication | LED Display | Vibration | Audible alarms | LED|
 |Pattern | Normal | 2D | 3D | Normal|
 |Firm grip on ball | Adjusting Nuts | Rubber gripper | Adjusting Nuts |  
 |Maintain constant support with ball | Springs | hand gripper | steel | |
 |Rotate the ball | Stepper motors | AC Motors | DC Motors |  
+
