@@ -16,4 +16,8 @@
 | Which kind of colours can be painted on ball? | Bright or light colours | yes |   |   |  
 
 ## PROBLEM DEFINITION
-Design a semiautomatic ardino based egg ball painter which is compact in size and should be able to provide aesthetic designs on the object. The machine should be capable of using multiple colors and should be of excellent quality.  The machine should print the given pattern or design over the ball. The machine should be able to print one ball at a single time. The completion of this machine should not exceed above 4000 rupees. The pen holder of the machine should hold the pen and should be able to provide signals before and after completion  of painting .The final product should be portable and user friendly.
+1.1 Design a semi-automatic compact egg/ball painter of excellent quality which is capable to print aesthetic designs with multiple colors        
+
+1.2 Design a semi-automatic compact egg/ball painter of excellent quality which is capable to print aesthetic designs with multiple colours. Itshould be able to make designs on 1 egg\ball at a single time.The minimum budget needed for the completetion of ball should not exceed above 4,000 ruppes.The duration needed to print a design on the ball must not exceed 10-15 minutes.
+
+1.3Design a semi-automatic compact egg/ball painter of excellent quality which is capable to print aesthetic designs with multiple colors. It should be able to make designs on 1 egg\ball at a single time.The minimum budget needed for the completetion of ball should not exceed above 4,000 ruppes.The duration needed to print a design on the ball must not exceed 10-15 minutes.The drawing arm used in the machine  should hold the pen with firm grip and should be capable of providing signals before and after completetion of painting.The finalised machine should be portable and user friendly.                                                  
