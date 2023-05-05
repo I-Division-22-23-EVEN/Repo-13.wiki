@@ -20,15 +20,6 @@
 ![WhatsApp Image 2023-05-05 at 15 16 11](https://user-images.githubusercontent.com/131159104/236436353-7f1cc371-8740-48f8-9e1b-b00eca066b2b.jpg)
 
 ### Morphological Chart
-|Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
-|-- | -- | -- | -- | -- | --|
-|1 | Ball Holder | Elastic Holder | Clamp Style ball holders |   |  
-|2 | Sensors | IR Sensor | Electric sensor | Pressure sensor |  
-|3 | Drawing | Markers | Pencils | Sketch pens | Crayons
-|4 | Indication | Vibration | Sound | LED | Audible alarms
-|5 | Pattern | 2D | Normal | 3D |  
-|6 | Pen Holder | Robotic Arm | Adjusting nuts |   |  
-####
 |Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
 |-- | -- | -- | -- | --|
 |Ball Holder |![WhatsApp Image 2023-05-05 at 15 16 10](https://user-images.githubusercontent.com/130496880/236433308-26dd82a3-622b-45c8-9f99-ea32a5627a25.jpg)|![WhatsApp Image 2023-05-05 at 15 16 10](https://user-images.githubusercontent.com/130496880/236434000-86a1e411-8c29-4a4b-81aa-6964eab01eb5.jpg)|![WhatsApp Image 2023-05-05 at 15 16 10](https://user-images.githubusercontent.com/130496880/236433724-9e78bd19-0fd3-4828-819e-5930ef318268.jpg)|![WhatsApp Image 2023-05-05 at 15 16 10](https://user-images.githubusercontent.com/130496880/236434245-dfe4152e-873a-4bc5-975e-16376be252eb.jpg)|
