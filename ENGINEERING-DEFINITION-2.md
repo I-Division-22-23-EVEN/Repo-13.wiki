@@ -13,8 +13,7 @@
 |10 |   | Proper movement of the ball according to pen|
 |11 |   | Maintain constant contact with the ball|
 ## FUNTION TREE
-![WhatsApp Image 2023-05-05 at 15 16 11](https://user-images.githubusercontent.com/131159104/236430004-7d8bbce2-2367-41be-85ff-7ee3cfdce5dd.jpg)
-
+![Function Tree](C:\Users\hp\Downloads\WhatsApp Image 2023-05-05 at 15.16.10.jpg)
 
 
 
@@ -31,12 +30,9 @@
 ####
 |Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
 |-- | -- | -- | -- | --|
-|Ball Holder | Robotic arm joint![Robotic arm image](https://www.pantechsolutions.net/wp-content/uploads/2021/09/fpgabasedroboticarmcontrollerusingspartan3astickboard9.jpg)| Elastic Holder![Elastic holder image](https://m.media-amazon.com/images/I/51k28A8IImL._SX679_.jpg) | Clamp Style ball holders![Clamp style ball holder](https://5.imimg.com/data5/FB/YS/MY-52347675/ss-pipe-holder-clamp-500x500.jpeg) | |
-|Sensors | IR Sensors![IR Sensors](https://m.media-amazon.com/images/I/61gbfMxD+rL._SX522_.jpg) | Electric Sensors![Electric Sensors](https://m.media-amazon.com/images/I/81dhaHbW2sL._SX522_.jpg) |  | |
-|Drawing | Pencils![Pencil image](https://5.imimg.com/data5/NC/IK/MY-50490048/colour-pencils-500x500.jpg) | Pens![Pen Image](https://m.media-amazon.com/images/I/310HiBU8TXL._SX522_.jpg) | Markers![Markers image](https://www.penhouse.in/media/catalog/product/1/9/19212_artline_1.jpg?width=870&height=1110&store=default&image-type=image) | Crayons![Crayons Image](https://stylehub.shoppersstop.com/wp-content/uploads/2017/10/cryons.jpg)|
+|Ball Holder |![WhatsApp Image 2023-05-05 at 15 16 10](https://user-images.githubusercontent.com/130496880/236433308-26dd82a3-622b-45c8-9f99-ea32a5627a25.jpg)|![WhatsApp Image 2023-05-05 at 15 16 10](https://user-images.githubusercontent.com/130496880/236434000-86a1e411-8c29-4a4b-81aa-6964eab01eb5.jpg)|![WhatsApp Image 2023-05-05 at 15 16 10](https://user-images.githubusercontent.com/130496880/236433724-9e78bd19-0fd3-4828-819e-5930ef318268.jpg)|![WhatsApp Image 2023-05-05 at 15 16 10](https://user-images.githubusercontent.com/130496880/236434245-dfe4152e-873a-4bc5-975e-16376be252eb.jpg)|
+|Pen Holder|![WhatsApp Image 2023-05-05 at 15 58 15](https://user-images.githubusercontent.com/130496880/236435096-7059dcc6-c2fd-4c78-91b4-cd7e698dee97.jpg)|![WhatsApp Image 2023-05-05 at 15 58 21](https://user-images.githubusercontent.com/130496880/236435193-0e0bbd0c-8085-4faa-aa58-83a8f7607160.jpg)|![WhatsApp Image 2023-05-05 at 15 58 26](https://user-images.githubusercontent.com/130496880/236435311-7089a0a7-40ee-4275-9f5e-7ff19a2457b0.jpg)|![WhatsApp Image 2023-05-05 at 15 58 29](https://user-images.githubusercontent.com/130496880/236435387-00d431fa-b11f-4b14-b161-0b68ed43b888.jpg)|
+|Sensors | IR Sensors![IR Sensors](https://m.media-amazon.com/images/I/61gbfMxD+rL._SX522_.jpg) | Electric Sensors![Electric Sensors](https://m.media-amazon.com/images/I/81dhaHbW2sL._SX522_.jpg) | Magnetic Sensors![Electric Sensors Image](https://sensormeasurement.com.au/wp-content/uploads/2021/04/sensors-magnetic.jpg) | optical sensor![Optical sensors image ](https://www.pjeautomation.com/wp-content/uploads/2020/09/photoelectric-sensor.jpg)|
 |Indication | LED Display![LED Display Image](https://m.media-amazon.com/images/I/610Wzyqu5IL._SX522_.jpg) | Audible alarms ![Audible alarm image](https://www.hughes-safety.com/media/catalog/product/cache/f1d5df972ba9299f9c55dc8ed0290546/n/a/na-alarm_web.png) | BULB![BULB Image](https://m.media-amazon.com/images/I/51A-+wfKBeL._SY879_.jpg) | |
-|Pattern | Normal ![Normal design on egg Image](https://www.realsimple.com/thmb/NdmwVczx39vO7-JIxIrnZpXhQ9o=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/how-to-dye-easter-eggs-2000-0f8755d58fdf47c89584590d4eefc1f2.jpg)| 2D![2D image](https://cdn.trendhunterstatic.com/thumbs/egg-bot-2.jpeg?auto=webp) | 3D![3D Image](https://content.instructables.com/FN1/9IAS/KB9D9OK1/FN19IASKB9D9OK1.png?auto=webp&frame=1&fit=bounds&md=f95bdad57aff0479bf8d240e55d6f254) | |
-|Firm grip on ball | Drawing Compass![Compass image](https://elements-cover-images-0.imgix.net/3ab9b3f2-4118-416b-ad3f-00dc83512a9c?auto=compress%2Cformat&fit=max&w=1170&s=46a82e68ee9ad811bce61d3ea952e4ee) | Rubber gripper![Rubber Gripper Image](https://m.media-amazon.com/images/I/81KQJDP1-rL._SX522_.jpg) | |  
-|Maintain constant support with ball | Springs![Pen spring Image](https://5.imimg.com/data5/KS/QG/MY-7990318/ball-pen-spring-500x500.jpg) | hand gripper![Hand gripper Image](https://media.istockphoto.com/id/972346584/photo/robotic-arm-three-fingers-pencil.webp?s=612x612&w=is&k=20&c=lyEkfO0kpqNbHituNZ498BLdRrmZK29IO5es0Z4Abh0=) |  | |
-
+|Pattern drawing |![WhatsApp Image 2023-05-01 at 14 14 03](https://user-images.githubusercontent.com/130496880/236431477-0344e87a-3766-402b-86f7-3fcbffa9f1b7.jpg)| ![WhatsApp Image 2023-05-05 at 15 16 09](https://user-images.githubusercontent.com/130496880/236431928-c8a27071-b082-48b6-9ace-941b4621dd75.jpg)|![WhatsApp Image 2023-05-05 at 15 16 10](https://user-images.githubusercontent.com/130496880/236432145-07337c7a-48ef-462e-9e3e-b3787e128f8e.jpg)|![WhatsApp Image 2023-05-05 at 15 16 09](https://user-images.githubusercontent.com/130496880/236432961-4ca9fa17-963d-4db1-af20-4aaf73ce24ed.jpg)|
 
