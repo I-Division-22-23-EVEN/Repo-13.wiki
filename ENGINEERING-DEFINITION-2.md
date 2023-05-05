@@ -13,7 +13,8 @@
 |10 |   | Proper movement of the ball according to pen|
 |11 |   | Maintain constant contact with the ball|
 ## FUNTION TREE
-![WhatsApp Image 2023-05-04 at 20 08 36](https://user-images.githubusercontent.com/130496880/236283894-410c6aff-c51b-4777-a07c-d9fec1acb21c.jpg)
+![WhatsApp Image 2023-05-05 at 15 16 11](https://user-images.githubusercontent.com/131159104/236430004-7d8bbce2-2367-41be-85ff-7ee3cfdce5dd.jpg)
+
 
 
 
