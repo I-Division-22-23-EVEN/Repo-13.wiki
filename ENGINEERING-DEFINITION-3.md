@@ -17,3 +17,29 @@
 |Score(+) |   | 33 |   | 15 | 30|
 |Score (-) |   | 6 |   | 22 | 14|
 |Total |   | 27 |   | -7 | 16|
+
+
+
+Design No. | Objective | Score Allocated | Justification for the Score
+-- | -- | -- | --
+1 | Safety |   |  
+Ease of Use |   |  
+Portability |   |  
+Use of Standard Parts |   |  
+Cost |   |  
+2 | Safety |   |  
+Ease of Use |   |  
+Portability |   |  
+Use of Standard Parts |   |  
+Cost |   |  
+3 | Safety |   |  
+Ease of Use |   |  
+Portability |   |  
+Use of Standard Parts |   |  
+Cost |   |  
+4 | Safety |   |  
+Ease of Use |   |  
+Portability |   |  
+Use of Standard Parts |   |  
+Cost |   |  
+
