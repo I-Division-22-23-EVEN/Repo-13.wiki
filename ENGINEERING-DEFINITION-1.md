@@ -3,8 +3,8 @@
 |  What should the Adjusting nuts hold? | pen |   |   | yes |  
 | What should be the minimum budget required for the completion of the product | 3500-4000 | yes  |   |  |  
 | What should be the design printed on the ball? | aesthetic designs | yes |   |   |  
-| What kind of paint is to be used to print the design on the ball? | oil paint, acrylic paint,water paint | yes |   |   |  
-| What should be the maximum length of the holder? | yes |   | yes | yes |  
+| What should be the size of the machine? | Compact | yes |   |   |  
+| What are the objects to be printed? | Ball and Egg|   | | yes |  
 | Should the machine be automatic\ manual\ semiautomatic? | semi-automatic |   | yes |   |  
 | How many balls can it paint at one single time? | 1 |   |   | yes |  
 | What is the time required to paint one ball? | 10-15 min |   |   | yes |  
