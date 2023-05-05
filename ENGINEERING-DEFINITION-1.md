@@ -13,7 +13,7 @@
 | What should be the quality of machine? | good quality |   |   |   |  
 | What should be the signal given before and after completion of painting? | It should be able to provide signals before and after complition of painting |   | yes |   |  
 | should the machine designed be portable or not? | it should be portable |   | yes |   |  
-| Which kind of colours can be pained on ball? | Bright or light colours | yes |   |   |  
+| Which kind of colours can be painted on ball? | Bright or light colours | yes |   |   |  
 
 ## PROBLEM DEFINITION
 Design a semiautomatic arduino based egg ball painter which is compact in size and should be able to provide aesthetic designs on the object.The machine should be capable of using multiple colors and should be of excellent qualityThe machine should print the given pattern or design over the ball.The machine should be able to print one ball at a single time.The completion  of the machine should not exceed the budget above then 3500 to 4000. The adjusting nuts of the machine should hold the pen and should be able to provide signals before and after completetion of painting.The final product should be portable and user friendly.
