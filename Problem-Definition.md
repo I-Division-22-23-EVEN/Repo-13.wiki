@@ -16,7 +16,21 @@
 | Which kind of colours can be painted on ball? | Bright or light colours | yes |   |   |  
 
 ## PROBLEM DEFINITION
+|SI NO | OBJECTIVES|
+|-- | --|
+|1|Aesthetic Design|
+|2|Size of machine|
+|3|Semi-automatic|
+|4|Multiple colours|
+|5|Quality of machine|
+
 1.1 Design a semi-automatic compact egg/ball painter of excellent quality which is capable to print aesthetic designs with multiple colors        
+
+|SI NO |Functions|
+|-- | --|
+|1|Indication|
+|2|Portable|
+|3|
 
 1.2 Design a semi-automatic compact egg/ball painter of excellent quality which is capable to print aesthetic designs with multiple colours. Itshould be able to make designs on 1 egg\ball at a single time.The minimum budget needed for the completetion of ball should not exceed above 4,000 ruppes.The duration needed to print a design on the ball must not exceed 10-15 minutes.
 
