@@ -1,6 +1,6 @@
 | Questions | Answers | Objective | Function | Constraint |  
 | -- | -- | -- | -- | -- | --|
-| What is the size of the ball it can paint? | 5-10 cm |   |   | yes |  
+|  What should the Adjusting nuts hold? | pen |   |   | yes |  
 | What should be the minimum budget required for the completion of the product | 3500-4000 |   |   | yes |  
 | What should be the design printed on the ball? | aesthetic designs | yes |   |   |  
 | What kind of paint is to be used to print the design on the ball? | oil paint, acrylic paint,water paint | yes |   |   |  
