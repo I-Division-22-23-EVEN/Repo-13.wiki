@@ -1,6 +1,6 @@
 | Questions | Answers | Objective | Function | Constraint |  
 | -- | -- | -- | -- | -- | --|
-|  What should the Adjusting nuts hold? | pen |   |   | yes |  
+|  What should the Robotic Arm hold? | pen |   |   | yes |  
 | What should be the minimum budget required for the completion of the product | 3500-4000 | yes  |   |  |  
 | What should be the design printed on the ball? | aesthetic designs | yes |   |   |  
 | What should be the size of the machine? | Compact | yes |   |   |  
