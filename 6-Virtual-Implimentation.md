@@ -7,3 +7,5 @@
 ![WhatsApp Image 2023-05-16 at 16 06 52](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/71de91c4-7cd7-43f4-9edb-eb1cb69cbaeb)
 ![WhatsApp Image 2023-05-16 at 16 07 58](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/0aab9b77-6019-43d6-974c-aa4160003ab8)
 
+##6.2 BOM
+
