@@ -13,6 +13,12 @@
 # 6.2 BOM
 |SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|
 |-----|------------|------------------|-----------|---------|---|
+|1| BALL HOLDER UNIT| Clamp size Ball holders|-|1| |
+|2|           | Nuts and bolts|(20x3)mm,(100x4)mm,(75x3)mm|13,6,3,3| |
+
+
+|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|
+|-----|------------|------------------|-----------|---------|---|
 |1|INDICATION UNIT|LED|Red and yellow|2|10|
 |2|               |Breadboard|55mmx85mmx10mm|1|100|
 |3|               |Foam sheets|(300x300x12)mm|1|   |
@@ -32,6 +38,16 @@
 |7|           |Dc Motor|12v|1|120|
 |8|           |Arduino Mega 2560| -|11|1350|
 |9|          | Stepper Motor|-|1|170|
+|10|         |Relay|-| |
+|11|        |Ball Bearings|-|2-3| |
+
+
+
+|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|
+|-----|------------|------------------|-----------|---------|---|
+|1|SENSOR UNIT|IR sensors|-|1|300|
+
+
 
 
 
