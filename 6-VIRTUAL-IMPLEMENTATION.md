@@ -11,41 +11,43 @@
 ----------------------
 
 # 6.2 Bill Of Materials(BOM)
-|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|
-|-----|------------|------------------|-----------|---------|---|
-|1| BALL HOLDER UNIT| Clamp size Ball holders|-|1| |
-|2|           | Nuts and bolts|(20x3)mm,(100x4)mm,(75x3)mm|13,6,3,3| |
+|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
+|-----|------------|------------------|-----------|---------|---|------------------------------|
+|1| BALL HOLDER UNIT| Clamp size Ball holders|-|1|-|-|
+|2|           | Nuts and bolts|(20x3)mm,(100x4)mm,(75x3)mm|13,6,3,3|-|-|
+|3|           |Screws|(8X140)mm|1-2|-|-|
 
 
-|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|
-|-----|------------|------------------|-----------|---------|---|
-|1|INDICATION UNIT|LED|Red and yellow|2|10|
-|2|               |Breadboard|55mmx85mmx10mm|1|100|
-|3|               |Foam sheets|(300x300x12)mm|1|   |
-|4|               |Jumper wires|Male to Male,female to male,female to female|20|100|
-|5|               |IR Sensor|  -  |1|300|
-|6|           | Acrylic sheets|(15x15x10)mm|1| |
+|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
+|-----|------------|------------------|-----------|---------|---|------------------------------|
+|1|INDICATION UNIT|LED|Red and yellow|2|10|-|-|
+|2|               |Breadboard|55mmx85mmx10mm|1|100|-|
+|3|               |Resistor|100 ohm|2| -  |-|
+|4|               |Jumper wires|Male to Male,female to male,female to female|20|100|-|
+|5|               |IR Sensor|  -  |1|300|-|
+|6|               |Arudino mega 2560| |1|-|-|
 
 
-|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|
-|-----|------------|------------------|-----------|---------|---|
-|1|DRAWING UNIT|Acrylic sheet|18x18x3||1|
-|2|               |Breadboard|55mmx85mmx10mm|1|100|
-|3|               |Foam sheets|(300x300x12)mm|1|   |
-|4|               |Jumper wires|Male to Male,female to male,female to female|20|100|
-|5|               |IR Sensor|   - |1|300|
-|6|           | Nuts and bolts|(20x3)mm,(100x4)mm,(75x3)mm|13,6,3,3| |
-|7|           |Dc Motor|12v|1|120|
-|8|           |Arduino Mega 2560| -|11|1350|
-|9|          | Stepper Motor|-|1|170|
-|10|         |Relay|-| |
-|11|        |Ball Bearings|-|2-3| |
+|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
+|-----|------------|------------------|-----------|---------|---|------------------------------|
+|1|DRAWING UNIT|Acrylic sheet|18x18x3||1|-|
+|2|               |Breadboard|55mmx85mmx10mm|1|100|-|
+|3|               |Foam sheets|(300x300x12)mm|1| -  |-|
+|4|               |Jumper wires|Male to Male,female to male,female to female|20|100|-|
+|5|               |IR Sensor|   - |1|300|-|
+|6|           | Nuts and bolts|(20x3)mm,(100x4)mm,(75x3)mm|13,6,3,3|- |-|
+|7|           |Dc Motor|12v|1|120|-|
+|8|           |Arduino Mega 2560| -|11|1350|-|
+|9|          | Stepper Motor|NEMA 17|1|170|-|
+|10|         |Relay|-| -|-|
+|11|        |Ball Bearings|-|2-3|- |-|
+|12|        | Markers| |2| -|-|
 
 
 
-|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|
-|-----|------------|------------------|-----------|---------|---|
-|1|SENSOR UNIT|IR sensors|-|1|300|
+|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
+|-----|------------|------------------|-----------|---------|---|------------------------------|
+|1|SENSOR UNIT|IR sensors|-|1|300|-|
 
 
 
