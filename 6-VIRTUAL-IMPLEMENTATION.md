@@ -10,7 +10,7 @@
 
 ----------------------
 
-# 6.2 BOM
+# 6.2 Bill Of Materials(BOM)
 |SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|
 |-----|------------|------------------|-----------|---------|---|
 |1| BALL HOLDER UNIT| Clamp size Ball holders|-|1| |
