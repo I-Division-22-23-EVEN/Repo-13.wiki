@@ -30,7 +30,7 @@
 
 |SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
 |-----|------------|------------------|-----------|---------|---|------------------------------|
-|1|DRAWING UNIT|Acrylic sheet|18x18x3||1|-|
+|1|DRAWING UNIT|Acrylic sheet|18x18x3||1|-|Laser cutting and bending|
 |2|               |Breadboard|55mmx85mmx10mm|1|100|-|
 |3|               |Foam sheets|(300x300x12)mm|1| -  |-|
 |4|               |Jumper wires|Male to Male,female to male,female to female|20|100|-|
