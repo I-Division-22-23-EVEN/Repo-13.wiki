@@ -72,7 +72,7 @@
 ## Drawing Unit
 ![Screenshot 2023-06-06 113357](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/fc87cf9e-4239-4117-a278-70ddcf5071d4)
 
-# ball holder unit
+# Ball holder unit
 
 ![Screenshot 2023-06-06 113547](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/87f9a138-580a-4f7f-a81a-f5135f8ab667)
 
@@ -85,7 +85,7 @@
 ![Screenshot 2023-06-06 114537](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/15cf550f-feb9-46ba-9701-28e77328a4df)
 
 # 6.6 CIRCUIT DAIGRAM
-## DRAWING UNIT
+## Drawing Unit
 
 ![IMG-20230606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/4550866a-3824-4718-81b7-7c52b58b2e37)
 
@@ -93,9 +93,9 @@
 ![IMG-2023
 0606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1e565e2a-56eb-45e6-9ef5-e79ef63ae926)
 
-# indication unit
+# Indication unit
 ![IMG-20230606-WA0010](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1ab3296f-83c3-4191-afa5-d99c43f91513)
 
-# complete circuit daigram
+# Complete Circuit Diagram
 ![IMG-20230606-WA0012](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/6e786a14-44f7-4526-bc6e-327d54e15f4e)
 
