@@ -81,7 +81,11 @@
 ![IMG-20230606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/4550866a-3824-4718-81b7-7c52b58b2e37)
 
 # Sensor Unit
-![IMG-20230606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1e565e2a-56eb-45e6-9ef5-e79ef63ae926)
+![IMG-2023
+0606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1e565e2a-56eb-45e6-9ef5-e79ef63ae926)
 
 # indication unit
 ![IMG-20230606-WA0010](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1ab3296f-83c3-4191-afa5-d99c43f91513)
+
+# complete circuit daigram
+![IMG-20230606-WA0010](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/0bfc19a4-2b93-42a2-88af-e39e5e010b60)
