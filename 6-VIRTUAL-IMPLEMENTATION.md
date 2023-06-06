@@ -1,5 +1,6 @@
 ## 6.1 2D Sketch 
-![WhatsApp Image 2023-06-06 at 13 19 065](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/4c01c578-5715-445e-bfc9-28d699583b31)
+![image](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131139116/6e6d821e-21c5-4e7a-a465-93bf9f7723ac)
+
 ![WhatsApp Image 2023-06-06 at 13 19 054](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/c4962bcb-7862-4cda-9fc0-be6c2fedf242)
 ![WhatsApp Image 2023-06-06 at 13 19 053](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/002a3351-8bdd-4ac8-beba-b160dcdeae70)
 ![WhatsApp Image 2023-06-06 at 13 19 052](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/9523c2de-a3bf-4c7d-835a-680f74500709)
