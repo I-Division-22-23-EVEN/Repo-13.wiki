@@ -68,6 +68,8 @@
 |1| BALL HOLDER UNIT| Clamp size Ball holders|-|1|-|-|
 |2|           | Nuts and bolts|(20x3)mm,(100x4)mm,(75x3)mm|13,6,3,3|-|-|
 |3|           |Screws|(8X140)mm|1-2|-|-|
+|4|           |Acrylic Sheets|18x18x3|1|-|Laser cutting and bending|
+|5|           |Foam Sheets|(300x300x12)mm|1|-|-|
 
 
 |SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
@@ -77,7 +79,6 @@
 |3|               |Resistor|100 ohm|2| -  |-|
 |4|               |Jumper wires|Male to Male,female to male,female to female|20|100|-|
 |5|               |IR Sensor|  -  |1|300|-|
-|6|               |Arudino mega 2560| |1|-|-|
 
 
 |SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
@@ -97,22 +98,18 @@
 
 
 
-|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
-|-----|------------|------------------|-----------|---------|---|------------------------------|
-|1|SENSOR UNIT|IR sensors|-|1|300|-|
+|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|FABRICATION PROCESS IF REQUIRED|
+|-----|------------|------------------|-----------|---------|------------------------------|
+|1|Input Unit|IR sensors|-|1|-|
+|2|          | Mobile|-|1|-|
+|3|          |Jumper wires|Male to female,Male to Male,Female to Female|
+|4|          |Arduino Mega 2560|AT2560|1|-|
+|5|          |BreadBoard|170mmx63mmx10mm|1|-|
+|6|          |Bluetooth serial Module|HC-05|1|-|
+|
 
 
-### 6.7 Motor Sizing
 
-Ball Holder on Stepper Side
-Volume of Ball Holder=28.44 cm^3
-Density=1.188 g/cm^3
-Mass=Volume x Density
-     =28.44cm^3 x 1.88g/cm^3
-     =33.78 g
-Torque=Force x Radius x Factor of Safety
-      =1.287x0.331x1.5
-      =0.638 kg-cm
 
 
 
