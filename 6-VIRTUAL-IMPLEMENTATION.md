@@ -75,9 +75,9 @@
 # Complete Flowchart
 ![Screenshot 2023-06-06 114537](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/15cf550f-feb9-46ba-9701-28e77328a4df)
 
-# CIRCUIT DAIGRAM
+## 6.5 Circuit Diagram
 ![IMG-20230606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/4550866a-3824-4718-81b7-7c52b58b2e37)
 
-# SENSOR UNIT
+# Sensor Unit
 ![IMG-20230606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1e565e2a-56eb-45e6-9ef5-e79ef63ae926)
 
