@@ -60,7 +60,7 @@
 ![WhatsApp Image 2023-06-05 at 23 14 463](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/62b5b509-9200-4417-adb7-f2b8f3978478)
 ![WhatsApp Image 2023-06-05 at 23 15 244](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/ad8433bf-eaef-4837-bbf4-e85b7105a6bd)
 
-# 6.4 Flow Chart
+# 6.4 FLOWCHART
 ## Drawing Unit
 ![Screenshot 2023-06-06 113357](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/fc87cf9e-4239-4117-a278-70ddcf5071d4)
 
@@ -75,7 +75,9 @@
 # Complete Flowchart
 ![Screenshot 2023-06-06 114537](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/15cf550f-feb9-46ba-9701-28e77328a4df)
 
-## 6.5 Circuit Diagram
+# 6.5CIRCUIT DAIGRAM
+## DRAWING UNIT
+
 ![IMG-20230606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/4550866a-3824-4718-81b7-7c52b58b2e37)
 
 # Sensor Unit
