@@ -44,7 +44,8 @@
 
 
 # Complete Flowchart
-![Screenshot 2023-06-06 114537](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/15cf550f-feb9-46ba-9701-28e77328a4df)
+![image](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131159104/56d4047a-cc7a-419e-9d70-b4edb75ba02c)
+
 
 # 6.5 CIRCUIT DAIGRAM
 ## Drawing Unit
