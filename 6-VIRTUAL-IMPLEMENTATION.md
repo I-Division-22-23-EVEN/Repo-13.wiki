@@ -88,4 +88,5 @@
 ![IMG-20230606-WA0010](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1ab3296f-83c3-4191-afa5-d99c43f91513)
 
 # complete circuit daigram
-![IMG-20230606-WA0010](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/0bfc19a4-2b93-42a2-88af-e39e5e010b60)
+![IMG-20230606-WA0012](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/6e786a14-44f7-4526-bc6e-327d54e15f4e)
+
