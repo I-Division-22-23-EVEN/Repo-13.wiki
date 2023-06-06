@@ -102,5 +102,19 @@
 |1|SENSOR UNIT|IR sensors|-|1|300|-|
 
 
+### 6.7 Motor Sizing
+
+Ball Holder on Stepper Side
+Volume of Ball Holder=28.44 cm^3
+Density=1.188 g/cm^3
+Mass=Volume x Density
+     =28.44cm^3 x 1.88g/cm^3
+     =33.78 g
+Torque=Force x Radius x Factor of Safety
+      =1.287x0.331x1.5
+      =0.638 kg-cm
+
+
+
  
 
