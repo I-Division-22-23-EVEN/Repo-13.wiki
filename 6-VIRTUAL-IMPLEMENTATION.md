@@ -12,7 +12,57 @@
 
 ----------------------
 
-# 6.2 Bill Of Materials(BOM)
+
+
+### 6.2 3D Sketch of parts of model 
+![WhatsApp Image 2023-06-05 at 23 12 41](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/35caad18-93ab-4258-9fb4-74ba7cb3327b)
+![WhatsApp Image 2023-06-05 at 23 14 44](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/0cd1247a-8e30-48b7-8126-1fa681337843)
+![WhatsApp Image 2023-06-05 at 23 14 45](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/1b21622b-c56a-46f8-a9e9-99e3a468c6ba)
+![WhatsApp Image 2023-06-05 at 23 14 441+](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/6e1ff29b-e691-4a73-9108-578b579159aa)
+![WhatsApp Image 2023-06-05 at 23 14 451](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/1d6a6428-007d-4385-9d8f-19061bd3a83e)
+![WhatsApp Image 2023-06-05 at 23 14 452](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/5b3e2aed-f5af-439f-b638-de118b618938)
+![WhatsApp Image 2023-06-05 at 23 14 463](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/62b5b509-9200-4417-adb7-f2b8f3978478)
+![WhatsApp Image 2023-06-06 at 13 08 43](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/376bce42-642d-4fd8-ba67-96cfbb3a3222)
+![WhatsApp Image 2023-06-06 at 13 11 10](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/30d19924-6d19-47f2-ae04-5a4c5e10e378)
+
+
+### 6.3 3D part of whole model
+![WhatsApp Image 2023-06-06 at 13 08 57](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/fe1209e9-0e06-4e02-9d3b-385f7df2535c)
+
+
+# 6.4 FLOWCHART
+## Drawing Unit
+![Screenshot 2023-06-06 113357](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/fc87cf9e-4239-4117-a278-70ddcf5071d4)
+
+# Ball holder unit
+
+![Screenshot 2023-06-06 113547](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/87f9a138-580a-4f7f-a81a-f5135f8ab667)
+
+
+# Indication Unit
+![Screenshot 2023-06-06 113616](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/8ab0c761-a191-49cf-847c-0359a2af4af9)
+
+
+# Complete Flowchart
+![Screenshot 2023-06-06 114537](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/15cf550f-feb9-46ba-9701-28e77328a4df)
+
+# 6.5 CIRCUIT DAIGRAM
+## Drawing Unit
+
+![IMG-20230606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/4550866a-3824-4718-81b7-7c52b58b2e37)
+
+# Sensor Unit
+![IMG-2023
+0606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1e565e2a-56eb-45e6-9ef5-e79ef63ae926)
+
+# Indication unit
+![IMG-20230606-WA0010](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1ab3296f-83c3-4191-afa5-d99c43f91513)
+
+# Complete Circuit Diagram
+![IMG-20230606-WA0012](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/6e786a14-44f7-4526-bc6e-327d54e15f4e)
+
+
+### 6.6 Bill Of Materials(BOM)
 |SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
 |-----|------------|------------------|-----------|---------|---|------------------------------|
 |1| BALL HOLDER UNIT| Clamp size Ball holders|-|1|-|-|
@@ -52,50 +102,5 @@
 |1|SENSOR UNIT|IR sensors|-|1|300|-|
 
 
-### 6.3 3D Sketch of parts of model 
-![WhatsApp Image 2023-06-05 at 23 12 41](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/35caad18-93ab-4258-9fb4-74ba7cb3327b)
-![WhatsApp Image 2023-06-05 at 23 14 44](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/0cd1247a-8e30-48b7-8126-1fa681337843)
-![WhatsApp Image 2023-06-05 at 23 14 45](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/1b21622b-c56a-46f8-a9e9-99e3a468c6ba)
-![WhatsApp Image 2023-06-05 at 23 14 441+](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/6e1ff29b-e691-4a73-9108-578b579159aa)
-![WhatsApp Image 2023-06-05 at 23 14 451](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/1d6a6428-007d-4385-9d8f-19061bd3a83e)
-![WhatsApp Image 2023-06-05 at 23 14 452](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/5b3e2aed-f5af-439f-b638-de118b618938)
-![WhatsApp Image 2023-06-05 at 23 14 463](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/62b5b509-9200-4417-adb7-f2b8f3978478)
-![WhatsApp Image 2023-06-06 at 13 08 43](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/376bce42-642d-4fd8-ba67-96cfbb3a3222)
-![WhatsApp Image 2023-06-06 at 13 11 10](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/30d19924-6d19-47f2-ae04-5a4c5e10e378)
-
-
-### 6.4 3D part of whole model
-![WhatsApp Image 2023-06-06 at 13 08 57](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/fe1209e9-0e06-4e02-9d3b-385f7df2535c)
-
-
-# 6.5 FLOWCHART
-## Drawing Unit
-![Screenshot 2023-06-06 113357](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/fc87cf9e-4239-4117-a278-70ddcf5071d4)
-
-# Ball holder unit
-
-![Screenshot 2023-06-06 113547](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/87f9a138-580a-4f7f-a81a-f5135f8ab667)
-
-
-# Indication Unit
-![Screenshot 2023-06-06 113616](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/8ab0c761-a191-49cf-847c-0359a2af4af9)
-
-
-# Complete Flowchart
-![Screenshot 2023-06-06 114537](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/15cf550f-feb9-46ba-9701-28e77328a4df)
-
-# 6.6 CIRCUIT DAIGRAM
-## Drawing Unit
-
-![IMG-20230606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/4550866a-3824-4718-81b7-7c52b58b2e37)
-
-# Sensor Unit
-![IMG-2023
-0606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1e565e2a-56eb-45e6-9ef5-e79ef63ae926)
-
-# Indication unit
-![IMG-20230606-WA0010](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1ab3296f-83c3-4191-afa5-d99c43f91513)
-
-# Complete Circuit Diagram
-![IMG-20230606-WA0012](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/6e786a14-44f7-4526-bc6e-327d54e15f4e)
+ 
 
