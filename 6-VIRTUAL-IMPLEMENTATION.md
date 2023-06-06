@@ -50,7 +50,7 @@
 |1|SENSOR UNIT|IR sensors|-|1|300|-|
 
 
-### 3D Model of Ball painting
+### 6.3 3D Sketch 
 ![WhatsApp Image 2023-06-05 at 23 12 41](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/35caad18-93ab-4258-9fb4-74ba7cb3327b)
 ![WhatsApp Image 2023-06-05 at 23 14 44](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/0cd1247a-8e30-48b7-8126-1fa681337843)
 ![WhatsApp Image 2023-06-05 at 23 14 45](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/1b21622b-c56a-46f8-a9e9-99e3a468c6ba)
@@ -60,7 +60,7 @@
 ![WhatsApp Image 2023-06-05 at 23 14 463](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/62b5b509-9200-4417-adb7-f2b8f3978478)
 ![WhatsApp Image 2023-06-05 at 23 15 244](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/ad8433bf-eaef-4837-bbf4-e85b7105a6bd)
 
-# FLOW CHART
+### 6.4 Flow Chart
 ## Drawing Unit
 ![Screenshot 2023-06-06 113357](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/fc87cf9e-4239-4117-a278-70ddcf5071d4)
 
