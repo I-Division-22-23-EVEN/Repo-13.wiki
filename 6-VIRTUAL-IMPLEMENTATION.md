@@ -123,6 +123,38 @@
 |
 
 
+|SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
+|-----|------------|------------------|-----------|---------|---|------------------------------|
+|1|  Clamp size Ball holders|-|1|-|-|
+|2| Nuts and bolts|(20x3)mm,(100x4)mm,(75x3)mm|13,6,3,3|-|-|
+|3|Screws|(8X140)mm|1-2|-|-|
+|4|Acrylic Sheets|18x18x3|1|-|Laser cutting and bending|
+|5|Foam Sheets|(300x300x12)mm|1|-|-|
+|6|LED|Red and yellow|2|10|-|-|
+|7|Breadboard|55mmx85mmx10mm|1|100|-|
+|8|Resistor|100 ohm|2| -  |-|
+|9|Jumper wires|Male to Male,female to male,female to female|20|100|-|
+|10|IR Sensor|  -  |1|300|-|
+|11||Acrylic sheet|18x18x3||1|-|Laser cutting and bending|
+|12|Breadboard|55mmx85mmx10mm|1|100|-|
+|13|Foam sheets|(300x300x12)mm|1| -  |-|
+|14|Jumper wires|Male to Male,female to male,female to female|20|100|-|
+|15|IR Sensor|   - |1|300|-|
+|16| Nuts and bolts|(20x3)mm,(100x4)mm,(75x3)mm|13,6,3,3|- |-|
+|17| Dc Motor|12v|1|120|-|
+|18| Arduino Mega 2560| -|11|1350|-|
+|19| Stepper Motor|NEMA 17|1|170|-|
+|20|Relay|-| -|-|
+|21|Ball Bearings|-|2-3|- |-|
+|22| Markers| |2| -|-|
+|23|IR sensors|-|1|-|
+|24| Mobile|-|1|-|
+|25|Jumper wires|Male to female,Male to Male,Female to Female|
+|26|Arduino Mega 2560|AT2560|1|-|
+|27|BreadBoard|170mmx63mmx10mm|1|-|
+|28|Bluetooth serial Module|HC-05|1|-|
+
+
 
 
 
