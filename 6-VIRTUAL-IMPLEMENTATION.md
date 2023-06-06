@@ -26,7 +26,7 @@
 ![WhatsApp Image 2023-06-06 at 13 11 10](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/30d19924-6d19-47f2-ae04-5a4c5e10e378)
 
 
-### 6.3 3D part of whole model
+### 6.3 3D Sketch of Whole Model
 ![WhatsApp Image 2023-06-06 at 13 08 57](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/fe1209e9-0e06-4e02-9d3b-385f7df2535c)
 
 
