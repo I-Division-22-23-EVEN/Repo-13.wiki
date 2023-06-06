@@ -62,7 +62,7 @@
 ![IMG-20230606-WA0012](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/6e786a14-44f7-4526-bc6e-327d54e15f4e)
 
 
-### 6.6 Bill Of Materials(BOM)
+## 6.6 Bill Of Materials(BOM)
 |SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
 |-----|------------|------------------|-----------|---------|---|------------------------------|
 |1| BALL HOLDER UNIT| Clamp size Ball holders|-|1|-|-|
