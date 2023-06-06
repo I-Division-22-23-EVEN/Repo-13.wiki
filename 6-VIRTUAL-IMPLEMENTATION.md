@@ -50,18 +50,18 @@
 
 # 6.5 CIRCUIT DAIGRAM
 ## Drawing Unit
+![Drawing Unit 2](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131139116/fd91356f-a2b5-411f-8a06-ad9682f578ab)
 
-![IMG-20230606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/4550866a-3824-4718-81b7-7c52b58b2e37)
-
-# Sensor Unit
-![IMG-2023
-0606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1e565e2a-56eb-45e6-9ef5-e79ef63ae926)
+# Input  Unit
+![Input unit 2](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131139116/f35a809e-50a1-4624-b4d2-aa7fc16872c1)
 
 # Indication unit
-![IMG-20230606-WA0010](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/1ab3296f-83c3-4191-afa5-d99c43f91513)
+![Indication Unit](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131139116/94ebf974-47d7-48a5-ad3e-8d87792ba671)
+
 
 # Complete Circuit Diagram
-![IMG-20230606-WA0012](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/6e786a14-44f7-4526-bc6e-327d54e15f4e)
+![Complete Circuit Diagram 2](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131139116/cebfcf79-92a8-48a2-b8e7-e870c4f893b0)
+
 
 
 ## 6.6 Bill Of Materials(BOM)
