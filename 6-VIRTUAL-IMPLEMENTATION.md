@@ -14,7 +14,11 @@
 ![image](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131139116/85a0a6c5-e6e0-460e-99f5-3ea2d9b2275e)
 
 
-![WhatsApp Image 2023-05-16 at 4 05 57 PM](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131139116/210cbc85-7e3d-40ea-b9c5-326737b89409)![WhatsApp Image 2023-05-16 at 16 06 52](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/71de91c4-7cd7-43f4-9edb-eb1cb69cbaeb)
+![WhatsApp Image 2023-05-16 at 4 05 57 PM](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131139116/210cbc85-7e3d-40ea-b9c5-326737b89409)!
+
+![Stepper motor front view](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131139116/d8d56d74-71af-4c06-b221-7da06d8e3e5a)
+
+![Stepper motor side view](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131139116/3ca10d8e-7dac-4dc6-bfba-7ab2f2a5c8f0)
 
 
 ----------------------
