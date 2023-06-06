@@ -61,14 +61,18 @@
 ![WhatsApp Image 2023-06-05 at 23 15 244](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/ad8433bf-eaef-4837-bbf4-e85b7105a6bd)
 
 # FLOW CHART
-## DRAWING UNIT
+## Drawing Unit
 ![Screenshot 2023-06-06 113357](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/fc87cf9e-4239-4117-a278-70ddcf5071d4)
 
-# BALL HOLDER UNIT
+#Ball Holder Unit
 ![Screenshot 2023-06-06 113547](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/87f9a138-580a-4f7f-a81a-f5135f8ab667)
-# INDICATION UNIT
+
+
+# Indication Unit
 ![Screenshot 2023-06-06 113616](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/8ab0c761-a191-49cf-847c-0359a2af4af9)
-# COMPLETE FLOWCHART
+
+
+# Complete Flowchart
 ![Screenshot 2023-06-06 114537](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/15cf550f-feb9-46ba-9701-28e77328a4df)
 
 
