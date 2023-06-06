@@ -59,3 +59,7 @@
 ![WhatsApp Image 2023-06-05 at 23 14 452](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/5b3e2aed-f5af-439f-b638-de118b618938)
 ![WhatsApp Image 2023-06-05 at 23 14 463](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/62b5b509-9200-4417-adb7-f2b8f3978478)
 ![WhatsApp Image 2023-06-05 at 23 15 244](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/ad8433bf-eaef-4837-bbf4-e85b7105a6bd)
+
+# FLOW CHART
+## DRAWIMG UNIT
+![Screenshot 2023-06-06 113616](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/563460b2-b8ba-4ba3-ba59-1e4bdb879ec9)
