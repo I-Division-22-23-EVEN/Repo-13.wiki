@@ -50,7 +50,7 @@
 |1|SENSOR UNIT|IR sensors|-|1|300|-|
 
 
-### 6.3 3D Sketch 
+### 6.3 3D Sketch of parts of model 
 ![WhatsApp Image 2023-06-05 at 23 12 41](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/35caad18-93ab-4258-9fb4-74ba7cb3327b)
 ![WhatsApp Image 2023-06-05 at 23 14 44](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/0cd1247a-8e30-48b7-8126-1fa681337843)
 ![WhatsApp Image 2023-06-05 at 23 14 45](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/1b21622b-c56a-46f8-a9e9-99e3a468c6ba)
@@ -58,9 +58,15 @@
 ![WhatsApp Image 2023-06-05 at 23 14 451](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/1d6a6428-007d-4385-9d8f-19061bd3a83e)
 ![WhatsApp Image 2023-06-05 at 23 14 452](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/5b3e2aed-f5af-439f-b638-de118b618938)
 ![WhatsApp Image 2023-06-05 at 23 14 463](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/62b5b509-9200-4417-adb7-f2b8f3978478)
-![WhatsApp Image 2023-06-05 at 23 15 244](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/ad8433bf-eaef-4837-bbf4-e85b7105a6bd)
+![WhatsApp Image 2023-06-06 at 13 08 43](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/376bce42-642d-4fd8-ba67-96cfbb3a3222)
+![WhatsApp Image 2023-06-06 at 13 11 10](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/30d19924-6d19-47f2-ae04-5a4c5e10e378)
 
-# 6.4 FLOWCHART
+
+### 6.4 3D part of whole model
+![WhatsApp Image 2023-06-06 at 13 08 57](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/fe1209e9-0e06-4e02-9d3b-385f7df2535c)
+
+
+# 6.5 FLOWCHART
 ## Drawing Unit
 ![Screenshot 2023-06-06 113357](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/fc87cf9e-4239-4117-a278-70ddcf5071d4)
 
@@ -76,7 +82,7 @@
 # Complete Flowchart
 ![Screenshot 2023-06-06 114537](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/15cf550f-feb9-46ba-9701-28e77328a4df)
 
-# 6.5CIRCUIT DAIGRAM
+# 6.6 CIRCUIT DAIGRAM
 ## DRAWING UNIT
 
 ![IMG-20230606-WA0003](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/131158495/4550866a-3824-4718-81b7-7c52b58b2e37)
