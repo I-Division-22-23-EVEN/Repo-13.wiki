@@ -32,13 +32,17 @@
 ![WhatsApp Image 2023-06-05 at 23 14 441+](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/6e1ff29b-e691-4a73-9108-578b579159aa)
 ![WhatsApp Image 2023-06-05 at 23 14 451](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/1d6a6428-007d-4385-9d8f-19061bd3a83e)
 ![WhatsApp Image 2023-06-05 at 23 14 452](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/5b3e2aed-f5af-439f-b638-de118b618938)
-![WhatsApp Image 2023-06-05 at 23 14 463](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/62b5b509-9200-4417-adb7-f2b8f3978478)
+![WhatsApp Image 2023-06-09 at 12 45 51](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/db2926d0-3b51-4e11-8df6-3f115980af81)
+![WhatsApp Image 2023-06-09 at 12 45 511](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/b911bed9-b3e5-4561-b03b-da72802a81d9)
+![WhatsApp Image 2023-06-09 at 12 45 52](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/21b07deb-b871-496b-8123-40edb364009a)
 ![WhatsApp Image 2023-06-06 at 13 08 43](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/376bce42-642d-4fd8-ba67-96cfbb3a3222)
 ![WhatsApp Image 2023-06-06 at 13 11 10](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/30d19924-6d19-47f2-ae04-5a4c5e10e378)
 
 
 ### 6.3 3D Sketch of Whole Model
-![WhatsApp Image 2023-06-06 at 13 08 57](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/fe1209e9-0e06-4e02-9d3b-385f7df2535c)
+![2](https://github.com/I-Division-22-23-EVEN/Repo-13/assets/130496880/62ee40b2-4202-40f7-9e98-0ef6ac454a5d)
+
+
 
 
 # 6.4 FLOWCHART
