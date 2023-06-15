@@ -124,9 +124,10 @@
 |4|          |Arduino Mega 2560|AT2560|1|-|
 |5|          |BreadBoard|170mmx63mmx10mm|1|-|
 |6|          |Bluetooth serial Module|HC-05|1|-|
-|
 
 
+
+Complete BOM
 |SL.NO|TYPE OF UNIT|NAME OF CONSUMABLE|DESCRIPTION|QUANTITY|COST|Fabrication process if neeeded|
 |-----|------------|------------------|-----------|---------|---|------------------------------|
 |1|  Clamp size Ball holders|-|1|-|-|
