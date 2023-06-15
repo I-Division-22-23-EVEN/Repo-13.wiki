@@ -139,24 +139,16 @@
 |8|Resistor|100 ohm|2| -  |-|
 |9|Jumper wires|Male to Male,female to male,female to female|20|100|-|
 |10|IR Sensor|  -  |1|300|-|
-|11||Acrylic sheet|18x18x3||1|-|Laser cutting and bending|
-|12|Breadboard|55mmx85mmx10mm|1|100|-|
-|13|Foam sheets|(300x300x12)mm|1| -  |-|
-|14|Jumper wires|Male to Male,female to male,female to female|20|100|-|
-|15|IR Sensor|   - |1|300|-|
-|16| Nuts and bolts|(20x3)mm,(100x4)mm,(75x3)mm|13,6,3,3|- |-|
-|17| Dc Motor|12v|1|120|-|
-|18| Arduino Mega 2560| -|11|1350|-|
-|19| Stepper Motor|NEMA 17|1|170|-|
-|20|Relay|-| -|-|
-|21|Ball Bearings|-|2-3|- |-|
-|22| Markers| |2| -|-|
-|23|IR sensors|-|1|-|
-|24| Mobile|-|1|-|
-|25|Jumper wires|Male to female,Male to Male,Female to Female|
-|26|Arduino Mega 2560|AT2560|1|-|
-|27|BreadBoard|170mmx63mmx10mm|1|-|
-|28|Bluetooth serial Module|HC-05|1|-|
+|11|Breadboard|55mmx85mmx10mm|1|100|-|
+|12|IR Sensor|   - |1|300|-|
+|13| Servo Motor|-|1|120|-|
+|14| Arduino Mega 2560| -|11|1350|-|
+|15| Stepper Motor|NEMA 17|1|170|-|
+|16|Relay|-| -|-|
+|17|Ball Bearings|-|2-3|- |-|
+|18| Markers| |2| -|-|
+|19| Mobile|-|1|-|
+|20|Bluetooth serial Module|HC-05|1|-|
 
 
 
