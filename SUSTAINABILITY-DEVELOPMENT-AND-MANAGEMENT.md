@@ -31,7 +31,7 @@ Embodied energy: Sum of all energies required to produce goods or services. The 
 
 7.SI unit for unit embodied and total embodied energy is MJ/kg usually
 
-## Densities in kg/m^3
+## DENSITIES IN KG/m^3
 
 1.Foam board : 320-800
 
@@ -41,7 +41,7 @@ Embodied energy: Sum of all energies required to produce goods or services. The 
 
 4.Steel : 7750-8050
 
-## Embodied energy calculation
+## EMBOIDED ENERGY CALCULATION
 
 
 S no | Constituents | Length (in m) | Wdth (in m) | Thickness (in m) | Radius (in m) | Volume (cubic metres) | Weight (in kg) | Quantity | Total volume (cubic metres) | Total weight (in kg) | Unit Embodied energy (MJ/kg) | Total Embodied Energy (MJ/kg)
